@@ -1,0 +1,3 @@
+Proof check failed on Theorem 1.3: missing base case induction step. See lines 45-50. Consider using proof by contradiction for Theorem 2.1.
+Student: Alice Smith
+Assignment: Assignment 3
